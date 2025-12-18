@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npx convex dev)",
+      "Bash(npx convex env set:*)",
+      "Bash(npx convex deploy)",
+      "Bash(cat:*)",
+      "Bash(rm:*)",
+      "Bash(npx convex dev --once)",
+      "Bash(eas whoami:*)",
+      "Bash(eas build:configure:*)",
+      "Bash(grep:*)",
+      "Skill(frontend-design:frontend-design)",
+      "Bash(pkill:*)",
+      "Bash(npm run dev:*)",
+      "WebFetch(domain:developers.google.com)",
+      "Bash(export LANG=en_US.UTF-8:*)",
+      "Bash(npx expo:*)",
+      "Bash(npx tsc:*)",
+      "mcp__context7__resolve-library-id",
+      "mcp__context7__get-library-docs",
+      "Bash(eas project:info:*)",
+      "Bash(eas build:*)",
+      "mcp__revenuecat__mcp_RC_get_project",
+      "Bash(find:*)",
+      "Bash(npx app-icon:*)",
+      "Bash(npx @bam.tech/react-native-make:*)",
+      "Bash(node scripts/generate-assets.js:*)",
+      "Bash(ls:*)",
+      "Bash(npx icon-gen:*)",
+      "Bash(node:*)"
+    ]
+  }
+}
